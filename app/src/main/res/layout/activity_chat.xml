@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Chat">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="30sp"
+            android:text="Have you ever had thoughts of wanting to end your life?"/>
+        <Spinner
+            android:id="@+id/q1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:layout_margin="10dp"
+            android:dropDownSelector="@drawable/arrow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+
+            style="@style/Widget.AppCompat.DropDownItem.Spinner"
+            app:layout_constraintCircleRadius="20dp"
+            app:layout_constraintVertical_bias=".2"
+            android:background="#80A1FCFF"/>
+
+        <TextView
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="30sp"
+            android:text="Have you ever engaged yourself in self-harm to cope with emotional pain?"/>
+        <Spinner
+            android:id="@+id/q2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:layout_margin="10dp"
+            android:dropDownSelector="@drawable/arrow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+
+            style="@style/Widget.AppCompat.DropDownItem.Spinner"
+            app:layout_constraintCircleRadius="20dp"
+            app:layout_constraintVertical_bias=".2"
+            android:background="#80A1FCFF"/>
+        <TextView
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="30sp"
+            android:text="Do you often feel ovewhelmed by your emotions?"/>
+        <Spinner
+            android:id="@+id/q3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:layout_margin="10dp"
+            android:dropDownSelector="@drawable/arrow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+
+            style="@style/Widget.AppCompat.DropDownItem.Spinner"
+            app:layout_constraintCircleRadius="20dp"
+            app:layout_constraintVertical_bias=".2"
+            android:background="#80A1FCFF"/>
+        <TextView
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="30sp"
+            android:text="Have you ever felt like you cannot escape or stop thinking about the distress?"/>
+        <Spinner
+            android:id="@+id/q4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:layout_margin="10dp"
+            android:dropDownSelector="@drawable/arrow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+
+            style="@style/Widget.AppCompat.DropDownItem.Spinner"
+            app:layout_constraintCircleRadius="20dp"
+            app:layout_constraintVertical_bias=".2"
+            android:background="#80A1FCFF"/>
+        <TextView
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="30sp"
+            android:text="Have you ever thought about harming someone else?"/>
+        <Spinner
+            android:id="@+id/q5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:layout_margin="10dp"
+            android:dropDownSelector="@drawable/arrow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+
+            style="@style/Widget.AppCompat.DropDownItem.Spinner"
+            app:layout_constraintCircleRadius="20dp"
+            app:layout_constraintVertical_bias=".2"
+            android:background="#80A1FCFF"/>
+        <TextView
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="30sp"
+            android:text="Do you often feel emotionally isolated or alone?"/>
+        <Spinner
+            android:id="@+id/q6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:layout_margin="10dp"
+            android:dropDownSelector="@drawable/arrow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+
+            style="@style/Widget.AppCompat.DropDownItem.Spinner"
+            app:layout_constraintCircleRadius="20dp"
+            app:layout_constraintVertical_bias=".2"
+            android:background="#80A1FCFF"/>
+        <TextView
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="30sp"
+            android:text="Do you frequently withdraw from friends, family or activity due to distress"/>
+        <Spinner
+            android:id="@+id/q7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:layout_margin="10dp"
+            android:dropDownSelector="@drawable/arrow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+
+            style="@style/Widget.AppCompat.DropDownItem.Spinner"
+            app:layout_constraintCircleRadius="20dp"
+            app:layout_constraintVertical_bias=".2"
+            android:background="#80A1FCFF"/>
+
+        <TextView
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="30sp"
+            android:text="How many times did this Happen?"/>
+        <EditText
+            android:id="@+id/q8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:layout_margin="10dp"
+            android:dropDownSelector="@drawable/arrow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:inputType="number"
+            app:layout_constraintCircleRadius="20dp"
+            app:layout_constraintVertical_bias=".2"
+            android:background="#80A1FCFF"/>
+
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/submit"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Submit"
+            android:background="@drawable/btn"
+            android:layout_margin="20dp"
+            />
+
+
+
+    </LinearLayout>
+
+</ScrollView>
